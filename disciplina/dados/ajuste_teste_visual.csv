@@ -1,0 +1,7 @@
+modelo,etapa,n,RMSE,R2
+Ridge historico,ajuste,1015,32.53671915851887,0.493322589633967
+Ridge historico,validação fora da amostra (agregada),480,36.68085911557008,0.418913971023984
+Ridge historico,teste,366,35.57225652306853,0.2375654947728646
+"ARMAX(1,2) calendario",ajuste,1015,32.60159710828225,0.4912999539247457
+"ARMAX(1,2) calendario",validação fora da amostra (agregada),480,36.62506712268174,0.4206803032652454
+"ARMAX(1,2) calendario",teste,366,35.777059542179025,0.22876097079037827
