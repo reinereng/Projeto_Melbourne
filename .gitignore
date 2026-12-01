@@ -1,0 +1,18 @@
+# Dados brutos do Bureau of Meteorology: obter no fornecedor (condições de uso do BoM)
+IDCJAC0009_*.zip
+
+# Python e Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Compilação LaTeX
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+resultados_disciplina/
+resultados_disciplina.zip
+artigo/_verificacao/
