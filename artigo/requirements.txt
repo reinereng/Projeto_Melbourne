@@ -1,0 +1,10 @@
+# Versões com que os resultados do artigo foram gerados e reproduzidos exatamente (Python 3.12).
+# Com versões mais novas do scikit-learn e do statsmodels, o Ensemble (HistGB e Random Forest)
+# e os modelos SARIMAX mudam na segunda ou terceira casa decimal.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+statsmodels==0.14.4
+matplotlib==3.10.3
+jupyter

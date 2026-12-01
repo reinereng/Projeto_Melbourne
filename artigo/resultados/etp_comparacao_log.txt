@@ -1,0 +1,13 @@
+Media historica 0.0 seconds 0 nonconverged
+Media exponencial 0.0 seconds 0 nonconverged
+Ridge historico 0.1 seconds 0 nonconverged
+Ridge completo 0.1 seconds 0 nonconverged
+ARMA(1,2) 3.9 seconds 0 nonconverged
+Ensemble historico 4.4 seconds 0 nonconverged
+Ensemble completo 6.7 seconds 0 nonconverged
+SARIMAX(2,0,1) Fourier 19.1 seconds 0 nonconverged
+ARMAX(1,2) calendario 39.0 seconds 0 nonconverged
+SARIMAX(2,0,1) Fourier+DOW 46.4 seconds 1 nonconverged
+ARMAX(1,2) completo 68.9 seconds 0 nonconverged
+SARIMAX(2,0,1) completo 70.3 seconds 1 nonconverged
+DONE
